@@ -71,17 +71,9 @@ const PortfolioSection = () => {
       field: "Hands-On Investments",
     },
     {
-      title: "AI4Humain",
+      title: "Baquelis",
       category: "DEEP TECH",
       description: "AI and Robotics",
-      status: "active",
-      statusText: "Active",
-      field: "Hands-On Investments",
-    },
-    {
-      title: "3CM Realtors",
-      category: "SaaS Software Publisher",
-      description: "Real Estate SaaS and AI powered tools",
       status: "active",
       statusText: "Active",
       field: "Hands-On Investments",
@@ -96,7 +88,7 @@ const PortfolioSection = () => {
     },
 
     {
-      title: "Pedra Latina",
+      title: "Core & Co Real Assets",
       category: "Real Estate ",
       description: "Development",
       status: "active",
@@ -118,34 +110,11 @@ const PortfolioSection = () => {
       statusText: "Active",
     },
     {
-      title: "LivMeds",
-      category: "HEALTHTECH",
-      description: "Medical technology",
-      status: "active",
-      statusText: "Active",
-    },
-    {
       title: "Pess Energy",
       category: "CLEANTECH",
       description: "Renewable energy",
       status: "active",
       statusText: "Active",
-    },
-    {
-      title: "Seecly	",
-      category: "HealthTech",
-      description: "2nd Hand goods marketplace ",
-      status: "exited",
-      statusText: "Exited",
-    },
-
-    {
-      title: "Trust-Place",
-      category: "SaaS Platform",
-      description:
-        "Digital product certification and post-purchase traceability",
-      status: "active",
-      statusText: "active",
     },
     {
       title: "YSEND Group	",
@@ -155,9 +124,10 @@ const PortfolioSection = () => {
       statusText: "Exited",
     },
     {
-      title: "Envoi du Net - Yourstore",
-      category: "E-commerce logistics and shipping solutions",
-      description: "Co-founder",
+      title: "Cosmic Data",
+      category: "Local Marketing SaaS",
+      description:
+        "Social media, local listings, and review management for retail and franchise networks",
       status: "active",
       statusText: "Active",
     },

@@ -44,7 +44,7 @@ const EcosystemSection = () => {
     "Logistics & Supply Chain",
     "Corporate (Legal, Finance, HR & Compliance)",
   ];
-  const partners = ["M3", "YSEND", "DELICITY", "COSMIC DATA", "TRUSTPLACE"];
+  const partners = ["M3", "YSEND", "DELICITY", "COSMIC DATA"];
 
   return (
     <section
